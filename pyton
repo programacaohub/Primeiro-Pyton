@@ -1,0 +1,23 @@
+print("==== CALCULADORA DE IMC ====")
+
+peso = float(input("Digite seu peso: "))
+altura = float(input("Digite sua altura: "))
+
+imc = peso / (altura ** 2)
+
+print(f"\nSeu IMC é: {imc:.2f}")
+
+if imc < 18.5:
+    print("Você está abaixo do peso! Vá comer!")
+
+elif 18.5 <= imc <= 29.9:
+    print("Parabéns, seu peso está normal")
+
+elif 30.0 <= imc <= 34.9:
+    print("Você está começando a ficar obeso")
+
+elif 35.0 <= imc <= 39.9:
+    print("Você está bem obeso, fecha a boca!!")
+
+elif imc >= 40:
+    print("Você já era! Compre ozempic")
